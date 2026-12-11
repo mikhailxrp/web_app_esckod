@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { prisma } from '@/lib/prisma';
 import { generatePassword, hashPassword } from '@/lib/password';
 import { checkRateLimit } from '@/lib/rateLimit';
-import { sendPasswordResetEmail } from '@/lib/resend';
+import { sendPasswordResetEmail } from '@/lib/mail';
 import { resetSchema } from '@/lib/validations/auth';
 
 const PASSWORD_LENGTH = 12;

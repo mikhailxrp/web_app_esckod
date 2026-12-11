@@ -3,7 +3,7 @@ import { writeAuditLog } from '@/lib/admin/auditLog';
 import { adminAuth as auth } from '@/lib/auth-admin';
 import { generatePassword, hashPassword } from '@/lib/password';
 import { prisma } from '@/lib/prisma';
-import { sendAdminPasswordResetEmail } from '@/lib/resend';
+import { sendAdminPasswordResetEmail } from '@/lib/mail';
 
 interface RouteContext {
   params: Promise<{ id: string }>;
