@@ -39,7 +39,7 @@
 
 - UI dashboard и админки (это в других модулях)
 - Email-рассылки и редактирование текста писем — out of scope (закрыто с заказчиком). См. PRD → Out of Scope.
-- Тексты системных писем (генерация пароля при регистрации, новый пароль при reset) — захардкожены в `lib/resend.ts`. Изменение текстов = изменение кода + новый деплой.
+- Тексты системных писем (генерация пароля при регистрации, новый пароль при reset) — захардкожены в `lib/mail.ts`. Изменение текстов = изменение кода + новый деплой.
 - OAuth (Google/GitHub) — out of scope
 - 2FA — out of scope
 
@@ -787,7 +787,7 @@ components/
 lib/
 ├── auth.ts                               # Auth.js v5 конфиг + экспорт { handlers, signIn, signOut, auth }
 ├── password.ts                           # generatePassword(length), hashPassword(plain), comparePassword(plain, hash)
-├── resend.ts                             # Resend client + sendPasswordEmail() + sendPasswordResetEmail()
+├── mail.ts                               # Yandex Cloud Postbox client + sendPasswordEmail() + sendPasswordResetEmail()
 ├── rateLimit.ts                          # in-memory rate limiter
 └── validations/
     └── auth.ts                           # Zod schemas: registerSchema, resetSchema
